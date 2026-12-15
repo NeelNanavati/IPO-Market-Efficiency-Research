@@ -1,0 +1,21 @@
+Stage 7: Allocation-Adjusted Profitability
+Indian IPOs listed during 2023-2025.
+Baseline uses final and non-suspect source flags.
+Source flags are not independent verification.
+Share-fill proxy = min(1, 1 / retail subscription).
+Share-fill proxy is not actual allotment probability.
+Application return = share-fill proxy * listing return.
+Allocated-capital return = sum(q*r) / sum(q).
+Covariance uses population denominator for exact decomposition.
+Negative covariance is consistent with adverse allocation exposure under the model.
+It does not establish Rock's information asymmetry mechanism.
+Bootstrap uses 5000 IPO resamples within listing years.
+Permutation shuffles allocation rates within listing years.
+IPO-level inference may not capture common market shocks.
+Application scenarios use final subscription information.
+They are retrospective comparisons, not implementable backtests.
+Capital cost uses assumed IPO closing-to-listing interval.
+Actual fund-release dates and transaction costs are unavailable.
+Alternative allocation exponents are hypothetical.
+No actual investor allotment outcomes are observed.
+Results are not annualized portfolio returns.

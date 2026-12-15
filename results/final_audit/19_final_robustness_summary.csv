@@ -1,0 +1,10 @@
+"test","supported"
+"Application return positive after excluding any IPO",TRUE
+"Covariance negative after excluding any IPO",TRUE
+"Application return positive after excluding any year",TRUE
+"Covariance negative after excluding any year",TRUE
+"Application return positive after excluding any month",TRUE
+"Covariance negative after excluding any month",TRUE
+"Covariance negative across allocation assumptions",TRUE
+"Month bootstrap application CI above zero",TRUE
+"Month bootstrap covariance CI below zero",TRUE

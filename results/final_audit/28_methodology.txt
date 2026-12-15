@@ -1,0 +1,18 @@
+Stage 8: Final Robustness Audit
+No original research data overwritten.
+Leave-one-out tests cover IPOs, years and months.
+Bootstrap resamples listing-month clusters within years.
+Clustered standard errors use listing month.
+Month clustering does not fully resolve overlapping return dependence.
+International restrictions are sensitivity tests, not full sample harmonization.
+US issue-size thresholds are measured in USD.
+Missing return scenarios are hypothetical, not imputed main estimates.
+Tipping points compare raw mean returns.
+Missing return eligibility uses a conservative December 11, 2026 cutoff.
+Temporal validation trains on earlier years and tests subsequent years.
+Final subscription data may contain look-ahead information.
+Out-of-sample R2 uses the training mean as benchmark.
+Allocation exponents and transaction costs are hypothetical.
+No causal or actual investor-level allotment claims are established.
+Random seed: 123.
+Bootstrap replications: 5000.

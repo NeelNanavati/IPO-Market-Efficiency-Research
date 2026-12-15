@@ -1,0 +1,19 @@
+Stage 6C: Sample Harmonization
+Original NSE benchmark files combined directly.
+Original IPO returns preserved.
+US reconstructed returns use exact listing matches.
+Prelisting histories excluded.
+US benchmark returns use reconstructed exit dates.
+Original and Indian exit dates remain approximations.
+US minimum offer price restriction: $5.
+The $5 restriction is not full Ritter eligibility.
+Missing delisting returns are not imputed.
+First-day returns remain provisional.
+Issue size analysis is within the US sample.
+HC3 heteroskedasticity-robust standard errors.
+Bootstrap replications: 2000.
+Holm correction within country-effect model specifications.
+Regressions are associational, not causal.
+Overlapping holding periods may affect inference.
+Benchmark adjustments use broad price indices.
+Corporate-action and ticker identity limitations remain.

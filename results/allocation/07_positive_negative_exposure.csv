@@ -1,0 +1,4 @@
+"outcome","observations","share_of_IPOs","mean_listing_return","mean_fill_pct","modeled_allocation_share","contribution_to_expected_return"
+"Positive",182,76.1506276150628,30.8291888401784,30.4536455520162,61.7521766912984,4.2844880286274
+"Negative",57,23.8493723849372,-8.02750475434467,60.2268674276979,38.2478233087016,-1.14255095921479
+"Zero",0,0,NA,NA,0,0

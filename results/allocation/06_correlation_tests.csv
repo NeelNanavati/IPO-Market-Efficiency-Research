@@ -1,0 +1,4 @@
+"relationship","observations","correlation","p_value","adjusted_p"
+"Subscription vs listing return",239,0.501457185213489,1.26808609644593e-16,2.68343425118202e-16
+"Share-fill proxy vs listing return",239,-0.50362138679191,8.9447808372734e-17,2.68343425118202e-16
+"Subscription vs adjusted return",239,-0.0251046025104603,0.699397540438772,0.699397540438772

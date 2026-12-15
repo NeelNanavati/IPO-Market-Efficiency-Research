@@ -1,0 +1,8 @@
+"symbol","company_name","ipo_date","offer_price","shares_offered","gross_proceeds","deal_type","sector","industry","first_day_return","return_1w","return_1m","return_3m","return_6m","return_1y","excess_vs_spx_1m","excess_vs_ixic_1m","excess_vs_dji_1m","current_vs_offer"
+"AIRE","reAlpha Tech Corp.","2023-10-23",23.01,4151519,95526452,"ipo","Real Estate","Real Estate Services",1667.362017,0.69535,-59.191656,-91.351586,-94.697957,-94.480661,-68.82523,-70.917271,-66.995109,-99.01
+"APGE","Apogee Therapeutics, Inc.","2023-07-14",17,17650000,300050000,"ipo","Healthcare","Biotechnology",694.529453,NA,NA,NA,NA,NA,NA,NA,NA,694.53
+"UCAR","U Power Ltd","2023-04-20",6,2416667,14500002,"ipo","Consumer Cyclical","Auto & Truck Dealerships",619.666667,-32.166667,-36.5,18.333333,-38,-99.1,-37.91429,-41.349388,-35.36914,-50.67
+"FIG","Figma, Inc.","2025-07-31",33,36937080,1218923640,"ipo","Technology","Software - Application",250,173.69697,112.969694,57.181815,13.242421,-26.30303,109.406859,109.06938,108.48159,-52.79
+"CRCL","Circle Internet Group, Inc.","2025-06-05",31,34000000,1.054e+09,"ipo","Financial Services","Capital Markets",168.483881,278.064506,508.935497,325.741923,157.83871,264.516129,504.285938,503.450841,504.104998,42.19
+"TOPW","AsiaStrategy","2025-04-02",4,2664000,10656000,"ipo","Consumer Cyclical","Luxury Goods",1182.250025,1218.64995,NA,NA,NA,730.75,NA,NA,NA,581.5
+"NMAX","Newsmax Inc.","2025-03-31",10,7500000,7.5e+07,"ipo","Communication Services","Broadcasting",735.10002,350,127.99999,83.09999,41.9,-47.8,119.10912,116.483608,123.305622,-34.7

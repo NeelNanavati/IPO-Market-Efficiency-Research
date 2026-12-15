@@ -1,0 +1,11 @@
+Source: Yahoo Finance via quantmod
+Research cutoff: 2026-12-14
+Retrieval date: 2026-12-14
+Entry: exact listing-day closing price
+Exit: last trading day before or on anniversary
+Maximum exit-date gap: seven calendar days
+Missing delisting returns are not imputed
+Ticker identity requires independent verification
+Original first-day returns remain provisional
+Historical Close assumed split-adjusted
+Adjusted Close used for total-return proxy
