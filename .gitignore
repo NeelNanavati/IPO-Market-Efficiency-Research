@@ -1,0 +1,23 @@
+# Local R project state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+# Mac/Office temp
+.DS_Store
+__MACOSX/
+._*
+~$*
+# Large, duplicated, or third-party inputs
+*.zip
+*.pdf
+*.xls
+*.xlsx
+**/raw_prices/
+# Ignore raw and row-level third-party data until rights review
+/data/raw/
+/data/processed/
+# Local secrets
+.env
+.env.*
