@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite this repository."
+type: software
+title: "The Economics of IPO Access: Underpricing, Investor Demand, and Allocation Scarcity"
+authors:
+  - family-names: "Nanavati"
+    given-names: "Neel"
+year: 2026
+repository-code: "https://github.com/NeelNanavati/IPO-Market-Efficiency-Research"
+abstract: "Empirical study of Indian and US IPOs, investor demand, aftermarket returns, and modeled primary-market allocation scarcity."
+keywords:
+  - "IPOs"
+  - "financial economics"
+  - "econometrics"
+  - "allocation scarcity"
+  - "India"
+  - "United States"
